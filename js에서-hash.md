@@ -1,7 +1,6 @@
-- 보통 자바스크립트에서는 key/value 형태의 object가 내장되어있어서, 따로 hash라이브러리가 있다기 보다는...
-HashTable이라는 객체를 만들거나 HashTable이라는 함수를 직접 짜거나 등등으로 hash 알고리즘을 사용한다고 한다.
+#### 보통 자바스크립트에서는 key/value 형태의 object가 내장되어있어서, 따로 hash라이브러리가 있다기 보다는 HashTable이라는 객체를 만들거나 HashTable이라는 함수를 직접 짜거나 등등으로 hash 알고리즘을 사용한다고 한다.
 
-- 아래 글은 '자바스크립트 프로그래밍 언어에 대한 연구'(http://steadypost.net/post/lecture/id/2/)에서 hash 관련 사용 부분만 데리고 온 글이다.
+#### 아래 글은 '자바스크립트 프로그래밍 언어에 대한 연구'(http://steadypost.net/post/lecture/id/2/)에서 hash 관련 사용 부분만 데리고 온 글이다.
 
 자바스크립트에는 해시테이블 (역주: name/value 형태의 데이터 구조)을 다루기 위한 아주 편리한 표기법이 있다.
 
@@ -67,7 +66,7 @@ for 구문안에는 열거를 할 수 있는 기능이 내장되어 있다.
 배열과 함수는 객체로 구현된다.
 
 
-- 간단한 샘플 프로그램 (챙's를 소개하는 간단한 해시 테이블을 만들어본다. 이때 키는 name/age/boyfriend로 한다.)
+#### 간단한 샘플 프로그램 (챙's를 소개하는 간단한 해시 테이블을 만들어본다. 이때 키는 name/age/boyfriend로 한다.)
 ~~~
 var changTable = {}; // var changTable = new Object(); 라고 해도 됨 
 changTable["name"] = "changchang";  // changTable.name = "changchang"; 으로 해도 됨
